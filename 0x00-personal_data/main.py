@@ -7,6 +7,8 @@ Main file
 import logging
 import re
 
+import utils.transport
+import utils.session
 RedactingFormatter = __import__('filtered_logger').RedactingFormatter
 filter_datum = __import__('filtered_logger').filter_datum
 get_db = __import__('filtered_logger').get_db
